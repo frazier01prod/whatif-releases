@@ -1,4 +1,3 @@
-# Theory releases
+# Whatif downloads
 
-Installer downloads for the Theory desktop app (TheoryADE.com).
-Get access at https://theoryade.com.
+The Windows installer for Whatif. Get it at [whatifwebuild.com](https://whatifwebuild.com).
